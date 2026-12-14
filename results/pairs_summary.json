@@ -1,0 +1,51 @@
+{
+  "negative_policy": "same_source",
+  "val": {
+    "positive_pairs": 3000,
+    "negative_pairs": 3000,
+    "positive_pairs_available": 3756,
+    "identities": 48,
+    "unique_images_used": 617,
+    "positives_per_identity": {
+      "min": 36,
+      "max": 70
+    },
+    "pairs_by_source": {
+      "FEI/neg": 1227,
+      "FEI/pos": 1227,
+      "MUCT/neg": 1773,
+      "MUCT/pos": 1773
+    },
+    "checks": {
+      "canonical_no_self_pairs": true,
+      "no_duplicate_pairs": true,
+      "labels_consistent": true,
+      "identities_disjoint_from_train": true,
+      "no_raw_md5_shared_with_train": true
+    }
+  },
+  "test": {
+    "positive_pairs": 5000,
+    "negative_pairs": 5000,
+    "positive_pairs_available": 7172,
+    "identities": 95,
+    "unique_images_used": 1197,
+    "positives_per_identity": {
+      "min": 36,
+      "max": 57
+    },
+    "pairs_by_source": {
+      "FEI/neg": 2086,
+      "FEI/pos": 2086,
+      "MUCT/neg": 2914,
+      "MUCT/pos": 2914
+    },
+    "checks": {
+      "canonical_no_self_pairs": true,
+      "no_duplicate_pairs": true,
+      "labels_consistent": true,
+      "identities_disjoint_from_train": true,
+      "no_raw_md5_shared_with_train": true
+    }
+  }
+}

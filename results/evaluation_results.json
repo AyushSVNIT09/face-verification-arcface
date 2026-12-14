@@ -1,0 +1,343 @@
+{
+  "verification": {
+    "final_threshold": 0.35,
+    "decision_rule": "cosine >= 0.35 -> MATCH, else NON-MATCH",
+    "threshold_selection": {
+      "policy": "far1",
+      "raw_threshold_on_val": 0.34363800000000005,
+      "candidates_on_val": {
+        "far1": 0.34363800000000005,
+        "far0.1": 0.7125210000000001,
+        "eer": 0.40000800000000014,
+        "max_accuracy": 0.357028
+      },
+      "rounded_threshold": 0.35,
+      "val_metrics_at_threshold": {
+        "threshold": 0.35,
+        "TP": 2993,
+        "FP": 28,
+        "TN": 2972,
+        "FN": 7,
+        "accuracy": 0.9941666666666666,
+        "precision": 0.9907315458457464,
+        "recall_TAR": 0.9976666666666667,
+        "f1": 0.9941870121242319,
+        "FAR": 0.009333333333333334,
+        "FRR": 0.0023333333333333335
+      }
+    },
+    "test_metrics_at_threshold": {
+      "threshold": 0.35,
+      "TP": 4957,
+      "FP": 114,
+      "TN": 4886,
+      "FN": 43,
+      "accuracy": 0.9843,
+      "precision": 0.9775192269769276,
+      "recall_TAR": 0.9914,
+      "f1": 0.9844106841425876,
+      "FAR": 0.0228,
+      "FRR": 0.0086
+    },
+    "test_roc": {
+      "n_genuine": 5000,
+      "n_impostor": 5000,
+      "auc": 0.998979,
+      "eer": 0.0124,
+      "eer_threshold": 0.39091100000000034,
+      "tar_at_far_1e-2": 0.9848,
+      "threshold_at_far_1e-2": 0.413513,
+      "tar_at_far_1e-3": 0.9336,
+      "threshold_at_far_1e-3": 0.557125,
+      "genuine_mean": 0.7469503625999999,
+      "genuine_std": 0.11854827401325217,
+      "impostor_mean": 0.0487951102,
+      "impostor_std": 0.13731392985335922,
+      "auc_sklearn_check": 0.998979
+    },
+    "val_roc": {
+      "n_genuine": 3000,
+      "n_impostor": 3000,
+      "auc": 0.9989648888888889,
+      "eer": 0.005333333333333333,
+      "eer_threshold": 0.40000800000000014,
+      "tar_at_far_1e-2": 0.9976666666666667,
+      "threshold_at_far_1e-2": 0.345525,
+      "tar_at_far_1e-3": 0.611,
+      "threshold_at_far_1e-3": 0.712918,
+      "genuine_mean": 0.7326465320000001,
+      "genuine_std": 0.11757381439403777,
+      "impostor_mean": 0.040184434666666664,
+      "impostor_std": 0.13080337062707673
+    },
+    "test_per_source": {
+      "FEI": {
+        "n_genuine": 2086,
+        "n_impostor": 2086,
+        "auc": 0.9973831386525154,
+        "eer": 0.02205177372962608,
+        "eer_threshold": 0.362805,
+        "tar_at_far_1e-2": 0.959731543624161,
+        "threshold_at_far_1e-2": 0.430173,
+        "tar_at_far_1e-3": 0.8844678811121764,
+        "threshold_at_far_1e-3": 0.557125,
+        "genuine_mean": 0.7183456601150527,
+        "genuine_std": 0.13940899495615258,
+        "impostor_mean": 0.05952242617449664,
+        "impostor_std": 0.14157247721954533
+      },
+      "MUCT": {
+        "n_genuine": 2914,
+        "n_impostor": 2914,
+        "auc": 0.9998776408496319,
+        "eer": 0.004804392587508579,
+        "eer_threshold": 0.4626790000000002,
+        "tar_at_far_1e-2": 0.9975978037062457,
+        "threshold_at_far_1e-2": 0.406534,
+        "tar_at_far_1e-3": 0.9646533973919011,
+        "threshold_at_far_1e-3": 0.565704,
+        "genuine_mean": 0.7674271674673988,
+        "genuine_std": 0.09589850255304133,
+        "impostor_mean": 0.04111591283459162,
+        "impostor_std": 0.13365471482121216
+      }
+    },
+    "alternative_thresholds": {
+      "far1": {
+        "threshold": 0.35,
+        "test": {
+          "threshold": 0.35,
+          "TP": 4957,
+          "FP": 114,
+          "TN": 4886,
+          "FN": 43,
+          "accuracy": 0.9843,
+          "precision": 0.9775192269769276,
+          "recall_TAR": 0.9914,
+          "f1": 0.9844106841425876,
+          "FAR": 0.0228,
+          "FRR": 0.0086
+        }
+      },
+      "far0.1": {
+        "threshold": 0.72,
+        "test": {
+          "threshold": 0.72,
+          "TP": 3246,
+          "FP": 0,
+          "TN": 5000,
+          "FN": 1754,
+          "accuracy": 0.8246,
+          "precision": 1.0,
+          "recall_TAR": 0.6492,
+          "f1": 0.7872908076643221,
+          "FAR": 0.0,
+          "FRR": 0.3508
+        }
+      },
+      "eer": {
+        "threshold": 0.4,
+        "test": {
+          "threshold": 0.4,
+          "TP": 4932,
+          "FP": 58,
+          "TN": 4942,
+          "FN": 68,
+          "accuracy": 0.9874,
+          "precision": 0.988376753507014,
+          "recall_TAR": 0.9864,
+          "f1": 0.9873873873873874,
+          "FAR": 0.0116,
+          "FRR": 0.0136
+        }
+      },
+      "max_accuracy": {
+        "threshold": 0.36,
+        "test": {
+          "threshold": 0.36,
+          "TP": 4954,
+          "FP": 97,
+          "TN": 4903,
+          "FN": 46,
+          "accuracy": 0.9857,
+          "precision": 0.9807958820035636,
+          "recall_TAR": 0.9908,
+          "f1": 0.985772559944284,
+          "FAR": 0.0194,
+          "FRR": 0.0092
+        }
+      }
+    },
+    "calibration_check": {
+      "val_impostor_q99": 0.34365686999999956,
+      "test_impostor_q99": 0.4120571900000004,
+      "val_same_source_identity_pairs": 568,
+      "test_same_source_identity_pairs": 2265,
+      "test_threshold_for_far_1e-2_diagnostic_only": 0.41203900000000004,
+      "note": "diagnostic only - the reported threshold is the validation one; the test set is not used to choose it"
+    },
+    "imagenet_baseline_test_roc": {
+      "n_genuine": 5000,
+      "n_impostor": 5000,
+      "auc": 0.89832326,
+      "eer": 0.1876,
+      "eer_threshold": 0.799592,
+      "tar_at_far_1e-2": 0.276,
+      "threshold_at_far_1e-2": 0.917716,
+      "tar_at_far_1e-3": 0.1454,
+      "threshold_at_far_1e-3": 0.940674,
+      "genuine_mean": 0.8640230884000001,
+      "genuine_std": 0.0777530364495753,
+      "impostor_mean": 0.6731389142,
+      "impostor_std": 0.13273648084753656
+    }
+  },
+  "gallery_probe": {
+    "protocol": "closed-set identification; 1 random enrolment image per identity; all other test images are probes; cosine similarity on L2-normalised embeddings",
+    "main": {
+      "gallery_identities": 95,
+      "probes": 1102,
+      "rank1": 0.9891107078039928,
+      "rank5": 0.9972776769509982,
+      "rank10": 1.0,
+      "mean_rank_of_true_identity": 1.0263157894736843
+    },
+    "main_per_source": {
+      "FEI": {
+        "probes": 413,
+        "rank1": 0.9854721549636803,
+        "rank5": 0.9927360774818402
+      },
+      "MUCT": {
+        "probes": 689,
+        "rank1": 0.9912917271407837,
+        "rank5": 1.0
+      }
+    },
+    "random_gallery_repeats": {
+      "n": 10,
+      "rank1_mean": 0.9873865698729583,
+      "rank1_std": 0.0067474814682473155,
+      "rank5_mean": 0.9972776769509982,
+      "rank5_std": 0.0021473973804354294
+    },
+    "frontal_enrolment": {
+      "gallery_identities": 95,
+      "probes": 1102,
+      "rank1": 0.9945553539019963,
+      "rank5": 1.0,
+      "rank10": 1.0,
+      "mean_rank_of_true_identity": 1.0072595281306715
+    },
+    "multi_shot_3_images": {
+      "gallery_identities": 95,
+      "probes": 912,
+      "rank1": 0.9967105263157895,
+      "rank5": 1.0,
+      "rank10": 1.0,
+      "mean_rank_of_true_identity": 1.0032894736842106
+    },
+    "same_source_gallery": {
+      "gallery_identities": 95,
+      "probes": 1102,
+      "rank1": 0.9891107078039928,
+      "rank5": 1.0,
+      "rank10": 1.0,
+      "mean_rank_of_true_identity": 1.0163339382940109
+    },
+    "cmc_main": [
+      0.9891107078039928,
+      0.9954627949183303,
+      0.9972776769509982,
+      0.9972776769509982,
+      0.9972776769509982,
+      0.9990925589836661,
+      0.9990925589836661,
+      0.9990925589836661,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "duplicate_audit": {
+    "flag_threshold": 0.7,
+    "same_source_cross_identity_centroid_cosine": {
+      "p99": 0.37524140983819965,
+      "p999": 0.5506711109280574,
+      "max": 0.8964388370513916
+    },
+    "within_identity_image_to_centroid_cosine": {
+      "min": 0.7404524087905884,
+      "median": 0.9363206624984741
+    },
+    "flagged_pairs": [
+      {
+        "centroid_cosine": 0.8964,
+        "source_identity_a": "muct_088",
+        "split_a": "val",
+        "source_identity_b": "muct_429",
+        "split_b": "val",
+        "crosses_train_eval": false
+      },
+      {
+        "centroid_cosine": 0.8098,
+        "source_identity_a": "muct_250",
+        "split_a": "train",
+        "source_identity_b": "muct_259",
+        "split_b": "test",
+        "crosses_train_eval": true
+      },
+      {
+        "centroid_cosine": 0.8007,
+        "source_identity_a": "fei_002",
+        "split_a": "val",
+        "source_identity_b": "fei_071",
+        "split_b": "train",
+        "crosses_train_eval": true
+      },
+      {
+        "centroid_cosine": 0.7068,
+        "source_identity_a": "muct_040",
+        "split_a": "test",
+        "source_identity_b": "muct_622",
+        "split_b": "test",
+        "crosses_train_eval": false
+      }
+    ],
+    "eval_identities_removed": [
+      "person_0002",
+      "person_0241",
+      "person_0289",
+      "person_0351",
+      "person_0429",
+      "person_0474"
+    ],
+    "test_verification_without_flagged": {
+      "pairs_kept": 9535,
+      "pairs_removed": 465,
+      "auc": 0.9990084651228454,
+      "eer": 0.012148337595907928,
+      "tar_at_far_1e-2": 0.9859591162502581,
+      "tar_at_far_1e-3": 0.9320669006813959,
+      "delta_auc": 2.946512284540681e-05,
+      "delta_eer": -0.000251662404092072
+    },
+    "gallery_probe_without_flagged": {
+      "gallery_identities": 92,
+      "probes": 1065,
+      "rank1": 0.9943661971830986,
+      "rank5": 0.9981220657276996,
+      "rank10": 1.0,
+      "mean_rank_of_true_identity": 1.019718309859155
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "selected_epoch": 15,
+  "selection_rule": "max val TAR@FAR=1%, then min EER, then max AUC",
+  "val_at_init": {
+    "n_genuine": 3000,
+    "n_impostor": 3000,
+    "auc": 0.8817813333333333,
+    "eer": 0.20733333333333334,
+    "eer_threshold": 0.8005965948104858,
+    "tar_at_far_1e-2": 0.27666666666666667,
+    "threshold_at_far_1e-2": 0.9119747877120972,
+    "tar_at_far_1e-3": 0.14,
+    "threshold_at_far_1e-3": 0.9366623759269714,
+    "genuine_mean": 0.857681393623352,
+    "genuine_std": 0.07700679451227188,
+    "impostor_mean": 0.6709551215171814,
+    "impostor_std": 0.145428866147995
+  },
+  "val_at_selected": {
+    "val_auc": 0.9980884444444446,
+    "val_eer": 0.013333333333333334,
+    "val_tar_far1": 0.985,
+    "val_tar_far01": 0.6483333333333333
+  },
+  "train_minutes": 5.816589963436127,
+  "device": "mps",
+  "args": {
+    "data_root": "../data",
+    "arch": "resnet50",
+    "keep_maxpool": true,
+    "emb_dim": 512,
+    "epochs": 20,
+    "P": 32,
+    "K": 4,
+    "lr": 0.0002,
+    "head_lr_mult": 10.0,
+    "weight_decay": 0.01,
+    "warmup_epochs": 2,
+    "arc_s": 30.0,
+    "arc_m": 0.3,
+    "tri_margin": 0.3,
+    "lambda_tri": 1.0,
+    "lambda_arc": 1.0,
+    "dropout": 0.2,
+    "seed": 42,
+    "device": null,
+    "out": "../data/ablation/arcface_plus_triplet.pth",
+    "tag": "arcface_plus_triplet"
+  }
+}

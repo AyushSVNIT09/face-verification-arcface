@@ -1,0 +1,12 @@
+# Tested with Python 3.10.12 on macOS (Apple M4 Pro, MPS backend).
+# CUDA or CPU also work: device is picked automatically (cuda > mps > cpu).
+torch==2.12.0
+torchvision==0.27.0
+numpy==2.2.6
+opencv-python==5.0.0.93      # YuNet face detector (cv2.FaceDetectorYN) + alignment
+pandas==2.3.3
+matplotlib==3.10.9
+scikit-learn==1.7.2          # only used to cross-check the AUC
+reportlab==5.1.0             # builds report.pdf
+Pillow==12.2.0
+tqdm==4.68.2

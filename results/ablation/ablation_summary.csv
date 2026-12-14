@@ -1,0 +1,4 @@
+objective,selected_epoch,val_auc,val_eer,val_tar_far1,val_tar_far01
+arcface_only,20,0.9982,0.0130,0.9803,0.7183
+triplet_only,8,0.9985,0.0133,0.9793,0.7893
+arcface_plus_triplet,15,0.9981,0.0133,0.9850,0.6483

@@ -1,0 +1,108 @@
+{
+  "sources": {
+    "FEI": {
+      "name": "FEI Face Database",
+      "url": "https://fei.edu.br/~cet/facedatabase.html",
+      "licence": "Research purposes only; use permitted, redistribution/reproduction not permitted."
+    },
+    "MUCT": {
+      "name": "MUCT Landmarked Face Database",
+      "url": "https://github.com/StephenMilborrow/muct",
+      "licence": "Freely available for research; consenting volunteers; images must not be reproduced in public documents."
+    }
+  },
+  "raw_images": 6552,
+  "raw_identities": 476,
+  "kept_images": 6065,
+  "kept_identities": 476,
+  "rejections": {
+    "extreme_pose": 463,
+    "no_face_detected": 23,
+    "low_detection_score": 1
+  },
+  "preprocessing": {
+    "detector": "OpenCV YuNet (face_detection_yunet_2023mar.onnx)",
+    "min_det_score": 0.8,
+    "max_abs_yaw": 0.5,
+    "min_iod_px": 20.0,
+    "alignment": "5-point similarity transform to ArcFace template",
+    "crop_size": 112,
+    "normalisation": "ImageNet mean/std at load time"
+  },
+  "split_ratios": [
+    0.7,
+    0.1,
+    0.2
+  ],
+  "seed": 42,
+  "splits": {
+    "train": {
+      "identities": 333,
+      "images": 4251,
+      "by_source": {
+        "FEI": {
+          "identities": 140,
+          "images": 1629
+        },
+        "MUCT": {
+          "identities": 193,
+          "images": 2622
+        }
+      },
+      "images_per_identity": {
+        "min": 9,
+        "mean": 12.77,
+        "max": 15
+      }
+    },
+    "val": {
+      "identities": 48,
+      "images": 617,
+      "by_source": {
+        "FEI": {
+          "identities": 20,
+          "images": 232
+        },
+        "MUCT": {
+          "identities": 28,
+          "images": 385
+        }
+      },
+      "images_per_identity": {
+        "min": 9,
+        "mean": 12.85,
+        "max": 15
+      }
+    },
+    "test": {
+      "identities": 95,
+      "images": 1197,
+      "by_source": {
+        "FEI": {
+          "identities": 40,
+          "images": 453
+        },
+        "MUCT": {
+          "identities": 55,
+          "images": 744
+        }
+      },
+      "images_per_identity": {
+        "min": 9,
+        "mean": 12.6,
+        "max": 15
+      }
+    }
+  },
+  "images_per_identity": {
+    "min": 9,
+    "mean": 12.74,
+    "median": 12.0,
+    "max": 15
+  },
+  "leakage_checks": {
+    "identity_overlap": 0,
+    "raw_md5_overlap_train_vs_eval": 0,
+    "twins_same_split": true
+  }
+}

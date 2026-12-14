@@ -1,0 +1,5 @@
+# Face images may not be redistributed (FEI / MUCT licences) - never commit or zip the data folder.
+data/
+__pycache__/
+*.pyc
+.DS_Store
